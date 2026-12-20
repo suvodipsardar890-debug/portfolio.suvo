@@ -546,28 +546,6 @@
   }
 
   /* ==========================================================
-     7. INTERACTIVE ACTION FIGURE (click / Enter / Space burst wave)
-     ========================================================== */
-  const actionFigure = document.getElementById("actionFigure");
-  if (actionFigure && !prefersReduced) {
-    let waveTimer = null;
-    const triggerFastWave = () => {
-      actionFigure.classList.add("is-waving-fast");
-      if (waveTimer) window.clearTimeout(waveTimer);
-      waveTimer = window.setTimeout(() => {
-        actionFigure.classList.remove("is-waving-fast");
-      }, 2200);
-    };
-    actionFigure.addEventListener("click", triggerFastWave);
-    actionFigure.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        triggerFastWave();
-      }
-    });
-  }
-
-  /* ==========================================================
      8. INTRO BIO SCROLL-SCRUBBED WORD REVEAL + "Intro" EMERGE
         FROM BEHIND BIO BOX (fully reversible on scroll up/down)
      ========================================================== */

@@ -493,8 +493,8 @@ img {
 
 .intro-grid {
   display: grid;
-  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
-  gap: clamp(2.5rem, 6vw, 5.5rem);
+  grid-template-columns: minmax(290px, 0.92fr) minmax(0, 1.18fr);
+  gap: clamp(2.5rem, 5.5vw, 5rem);
   align-items: end;
   padding-bottom: clamp(4rem, 8vw, 6.5rem);
 }
@@ -502,7 +502,219 @@ img {
 .intro-media {
   display: flex;
   justify-content: center;
-  align-items: flex-end;
+  align-items: stretch;
+  width: 100%;
+}
+
+/* ==========================================================
+   PROFESSIONAL DEVELOPER PROFILE CARD (Intro Left)
+   ========================================================== */
+.intro-profile-card {
+  position: relative;
+  width: min(100%, 460px);
+  padding: clamp(1.5rem, 2.8vw, 2.15rem);
+  border-radius: 18px;
+  border: 1px solid #222222;
+  background: linear-gradient(160deg, rgba(16, 18, 21, 0.96) 0%, rgba(9, 10, 12, 0.98) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  overflow: hidden;
+  transition: border-color var(--t), box-shadow var(--t);
+}
+
+.intro-profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(198, 255, 0, 0.65) 45%, transparent 100%);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.intro-profile-card:hover {
+  border-color: #32363b;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65), 0 0 36px rgba(198, 255, 0, 0.05);
+}
+
+.ipc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.ipc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #d8dee6;
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(198, 255, 0, 0.08);
+  border: 1px solid rgba(198, 255, 0, 0.28);
+}
+
+.ipc-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--lime);
+  box-shadow: 0 0 10px var(--lime);
+  animation: ipcPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes ipcPulse {
+  0%, 100% { opacity: 0.7; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.22); }
+}
+
+.ipc-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: #777d87;
+}
+
+.ipc-identity {
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid #1d1f23;
+}
+
+.ipc-name {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  font-variation-settings: "wdth" 120;
+  font-size: clamp(1.38rem, 2vw, 1.72rem);
+  letter-spacing: -0.025em;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.ipc-role {
+  margin-top: 0.28rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: 0.96rem;
+  color: #b7bdc6;
+  font-weight: 600;
+}
+
+.ipc-role em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.25em;
+  color: var(--lime);
+}
+
+.ipc-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem 1.15rem;
+}
+
+.ipc-meta dt {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6f7580;
+  margin-bottom: 0.22rem;
+}
+
+.ipc-meta dd {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #e4e8ee;
+  line-height: 1.38;
+}
+
+.ipc-code {
+  border-radius: 10px;
+  background: #060708;
+  border: 1px solid #1c1f24;
+  overflow: hidden;
+}
+
+.ipc-code-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.5rem 0.8rem;
+  border-bottom: 1px solid #181a1e;
+}
+
+.ipc-code-bar > span:not(.ipc-code-file) {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #2b2f36;
+}
+
+.ipc-code-bar > span:first-child {
+  background: rgba(198, 255, 0, 0.72);
+}
+
+.ipc-code-file {
+  margin-left: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.66rem;
+  color: #69707a;
+}
+
+.ipc-code pre {
+  padding: 0.85rem 0.95rem;
+  margin: 0;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.62;
+  color: #cdd4de;
+}
+
+.ipc-code .c-key {
+  color: #8f98a6;
+}
+
+.ipc-code .c-str {
+  color: #e6ecf5;
+}
+
+.ipc-code .c-lime {
+  color: var(--lime);
+}
+
+.ipc-footer-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid #1d1f23;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #9ba2ad;
+  transition: color var(--t);
+}
+
+.ipc-footer-link:hover {
+  color: var(--lime);
+}
+
+@media (max-width: 460px) {
+  .ipc-meta {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
 }
 
 .intro-portrait {
@@ -1900,7 +2112,8 @@ img {
   .af-wave-lines,
   .af-lens-glint,
   .anime-cutout-wrap,
-  .anime-wave-icon {
+  .anime-wave-icon,
+  .ipc-status-dot {
     animation: none !important;
     transform: none !important;
   }
