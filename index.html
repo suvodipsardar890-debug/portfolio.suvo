@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suvodip Sardar — Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Suvodip Sardar — Full-stack developer building modern websites, machine learning apps, and e-commerce stores."
+    />
+    <meta name="theme-color" content="#000000" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='15' fill='%23c6ff00'%3ES%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Archivo (expanded wdth 125, weight 900) + Instrument Serif italic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62.5..125,400..900;1,62.5..125,400..700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css?v=27" />
+  </head>
+  <body>
+    <!-- ==================================================
+         PRELOADER — SUVODIP + lime waterFill underline bar
+         ================================================== -->
+    <div id="preloader" aria-hidden="true">
+      <div class="preloader-text">SUVODIP</div>
+    </div>
+
+    <!-- ==================================================
+         NAVBAR (fixed, transparent, mix-blend-mode: difference)
+         ================================================== -->
+    <header class="navbar load-nav" id="navbar">
+      <a href="#home" class="nav-logo" aria-label="Suvodip Sardar Home">
+        SUVODIP SARDAR
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-mid" data-nav="home">Home</a>
+        <a href="#about" class="nav-mid" data-nav="about">About</a>
+        <a href="#service" class="nav-mid" data-nav="service">Service</a>
+        <a href="#project" class="nav-mid" data-nav="project">Project</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ==================================================
+           1. HERO (100vh)
+           PORTFOLIO appears first -> portrait rises -> nav & bottom row
+           ================================================== -->
+      <section class="hero" id="home" aria-label="Hero">
+        <div class="hero-stage">
+          <h1 class="hero-title load-word" id="heroTitle" aria-label="Portfolio">
+            <span class="hero-word gradient-text" id="heroWord">PORTFOLIO</span>
+          </h1>
+
+          <div class="hero-portrait-wrap load-portrait" id="heroPortraitWrap">
+            <img
+              src="./public/images/profile.webp?v=27"
+              alt="Portrait of Suvodip Sardar wearing a tailored charcoal herringbone double-breasted suit, white shirt, black tie, and black rectangular glasses"
+              class="hero-portrait"
+              width="864"
+              height="1152"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <div class="hero-bottom load-bottom">
+          <p class="hero-role">
+            <span class="role-bold">Software</span>
+            <span class="role-serif">Developer</span>
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="#about"
+              class="round-arrow-btn"
+              aria-label="Scroll to Intro"
+            >
+              <span aria-hidden="true">↙</span>
+            </a>
+            <a href="#contact" class="contact-pill">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           2. INTRO
+           Portrait left | Gradient "Intro" + glass bio right | 3-row marquee
+           ================================================== -->
+      <section class="intro" id="about" aria-labelledby="introHeading">
+        <div class="container intro-grid">
+          <div class="intro-media reveal">
+            <div
+              class="anime-intro-stage"
+              id="actionFigure"
+              role="button"
+              tabindex="0"
+              aria-label="Anime illustration of Suvodip Sardar wearing glasses and olive-navy plaid shirt saying Hii. Hover, click, or press Enter for a waving burst."
+            >
+              <div class="af-aura" aria-hidden="true"></div>
+
+              <!-- Floating animated "Hii!" badge with waving hand SVG -->
+              <div class="af-speech anime-speech" aria-hidden="true">
+                <span class="anime-wave-icon">
+                  <svg viewBox="0 0 28 28" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.2 4.5a1.6 1.6 0 0 1 3.2 0v7.2h.9V3.6a1.6 1.6 0 1 1 3.2 0v8.4h.9V6a1.6 1.6 0 0 1 3.2 0v9.6c0 4.9-3.6 8.9-8.5 8.9-3.4 0-6.2-1.8-7.8-4.7l-3-5.2a1.7 1.7 0 0 1 2.9-1.7l2 3.1V6.8a1.6 1.6 0 0 1 3 0z" fill="#C6FF00"/>
+                  </svg>
+                </span>
+                <span class="af-speech-text">Hii!</span>
+                <span class="af-speech-dot"></span>
+              </div>
+
+              <div class="anime-cutout-wrap">
+                <img
+                  src="./public/images/intro-anime.webp?v=1"
+                  alt="Anime-style portrait illustration of Suvodip Sardar in olive-navy plaid flannel shirt and black glasses"
+                  class="anime-cutout"
+                  width="431"
+                  height="412"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+
+              <!-- Soft lime pedestal ring glow -->
+              <div class="anime-base-glow" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="intro-content">
+            <h2 class="intro-heading gradient-text" id="introHeading">
+              Intro
+            </h2>
+
+            <div class="bio-glass reveal">
+              <p>
+                Hey, I'm <strong>Suvodip Sardar</strong>. A passionate
+                full-stack developer who loves to build modern websites, machine
+                learning apps and e-commerce stores. I enjoy turning ideas into
+                fast, scalable products with tech like
+                <strong>React.js</strong>, <strong>Node.js</strong>,
+                <strong>Python</strong> and <strong>MongoDB</strong>. I keep my
+                code clean, design with the user in mind, and keep learning new
+                tools like <strong>TensorFlow</strong> and
+                <strong>scikit-learn</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Three-Row Infinite Tech Marquee with edge mask fade -->
+        <div class="marquee" aria-label="Technologies and tools">
+          <!-- Row 1 (left) -->
+          <div class="marquee-row">
+            <div class="marquee-track marquee-left">
+              <div class="marquee-group">
+                <span>React.js</span><span>Next.js</span><span>Node.js</span>
+                <span>Express</span><span>Tailwind CSS</span><span>HTML</span>
+                <span>CSS</span><span>JavaScript</span><span>TypeScript</span>
+                <span>Bootstrap</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>React.js</span><span>Next.js</span><span>Node.js</span>
+                <span>Express</span><span>Tailwind CSS</span><span>HTML</span>
+                <span>CSS</span><span>JavaScript</span><span>TypeScript</span>
+                <span>Bootstrap</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>React.js</span><span>Next.js</span><span>Node.js</span>
+                <span>Express</span><span>Tailwind CSS</span><span>HTML</span>
+                <span>CSS</span><span>JavaScript</span><span>TypeScript</span>
+                <span>Bootstrap</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2 (right / opposite direction) -->
+          <div class="marquee-row">
+            <div class="marquee-track marquee-right">
+              <div class="marquee-group">
+                <span>Python</span><span>Django</span><span>Flask</span>
+                <span>FastAPI</span><span>TensorFlow</span><span>scikit-learn</span>
+                <span>Pandas</span><span>NumPy</span><span>OpenCV</span>
+                <span>Jupyter</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>Python</span><span>Django</span><span>Flask</span>
+                <span>FastAPI</span><span>TensorFlow</span><span>scikit-learn</span>
+                <span>Pandas</span><span>NumPy</span><span>OpenCV</span>
+                <span>Jupyter</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>Python</span><span>Django</span><span>Flask</span>
+                <span>FastAPI</span><span>TensorFlow</span><span>scikit-learn</span>
+                <span>Pandas</span><span>NumPy</span><span>OpenCV</span>
+                <span>Jupyter</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 3 (left) -->
+          <div class="marquee-row">
+            <div class="marquee-track marquee-left-slow">
+              <div class="marquee-group">
+                <span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span>
+                <span>Firebase</span><span>REST APIs</span><span>Stripe</span>
+                <span>Git</span><span>GitHub</span><span>Postman</span>
+                <span>VS Code</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span>
+                <span>Firebase</span><span>REST APIs</span><span>Stripe</span>
+                <span>Git</span><span>GitHub</span><span>Postman</span>
+                <span>VS Code</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span>
+                <span>Firebase</span><span>REST APIs</span><span>Stripe</span>
+                <span>Git</span><span>GitHub</span><span>Postman</span>
+                <span>VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           3. SERVICES — Right-aligned "WHAT I / CAN DO" + 6-row accordion
+           ================================================== -->
+      <section class="services" id="service" aria-labelledby="servicesHeading">
+        <div class="container services-head">
+          <h2 class="services-heading gradient-text reveal" id="servicesHeading">
+            <span>WHAT I</span>
+            <span>CAN DO</span>
+          </h2>
+        </div>
+
+        <div class="accordion" id="servicesAccordion" role="region" aria-label="Services">
+          <!-- 01 -->
+          <div class="acc-row reveal" data-row="01">
+            <button
+              type="button"
+              class="acc-trigger"
+              aria-expanded="false"
+              aria-controls="srv-panel-01"
+              id="srv-btn-01"
+            >
+              <span class="acc-num">01</span>
+              <span class="acc-title">Web Design &amp; UI</span>
+              <span class="acc-arrow" aria-hidden="true">↘</span>
+            </button>
+            <div class="acc-panel" id="srv-panel-01" role="region" aria-labelledby="srv-btn-01">
+              <div class="acc-panel-inner">
+                <ul class="acc-bullets">
+                  <li>Wireframing &amp; prototyping</li>
+                  <li>Design systems</li>
+                  <li>Responsive layouts</li>
+                  <li>Typography hierarchy</li>
+                  <li>Dark agency aesthetics</li>
+                  <li>Interactive micro-states</li>
+                </ul>
+                <p class="acc-desc">
+                  I design clean, high-contrast interfaces that balance strong visual identity with effortless usability across every screen.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 -->
+          <div class="acc-row reveal" data-row="02">
+            <button
+              type="button"
+              class="acc-trigger"
+              aria-expanded="false"
+              aria-controls="srv-panel-02"
+              id="srv-btn-02"
+            >
+              <span class="acc-num">02</span>
+              <span class="acc-title">Frontend Development</span>
+              <span class="acc-arrow" aria-hidden="true">↘</span>
+            </button>
+            <div class="acc-panel" id="srv-panel-02" role="region" aria-labelledby="srv-btn-02">
+              <div class="acc-panel-inner">
+                <ul class="acc-bullets">
+                  <li>React.js &amp; Next.js</li>
+                  <li>TypeScript &amp; JavaScript</li>
+                  <li>Tailwind CSS systems</li>
+                  <li>Accessible HTML semantics</li>
+                  <li>Smooth scroll animations</li>
+                  <li>Core Web Vitals tuning</li>
+                </ul>
+                <p class="acc-desc">
+                  I craft fast, responsive frontends that translate design direction faithfully into clean, maintainable components.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 -->
+          <div class="acc-row reveal" data-row="03">
+            <button
+              type="button"
+              class="acc-trigger"
+              aria-expanded="false"
+              aria-controls="srv-panel-03"
+              id="srv-btn-03"
+            >
+              <span class="acc-num">03</span>
+              <span class="acc-title">Backend &amp; API Development</span>
+              <span class="acc-arrow" aria-hidden="true">↘</span>
+            </button>
+            <div class="acc-panel" id="srv-panel-03" role="region" aria-labelledby="srv-btn-03">
+              <div class="acc-panel-inner">
+                <ul class="acc-bullets">
+                  <li>Node.js &amp; Express</li>
+                  <li>Python FastAPI &amp; Django</li>
+                  <li>REST API architecture</li>
+                  <li>MongoDB &amp; PostgreSQL</li>
+                  <li>Authentication &amp; security</li>
+                  <li>Scalable data schemas</li>
+                </ul>
+                <p class="acc-desc">
+                  I build reliable server-side architectures and clean APIs that power web applications, stores, and model inference smoothly.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 -->
+          <div class="acc-row reveal" data-row="04">
+            <button
+              type="button"
+              class="acc-trigger"
+              aria-expanded="false"
+              aria-controls="srv-panel-04"
+              id="srv-btn-04"
+            >
+              <span class="acc-num">04</span>
+              <span class="acc-title">AI &amp; Automation</span>
+              <span class="acc-arrow" aria-hidden="true">↘</span>
+            </button>
+            <div class="acc-panel" id="srv-panel-04" role="region" aria-labelledby="srv-btn-04">
+              <div class="acc-panel-inner">
+                <ul class="acc-bullets">
+                  <li>Machine learning models</li>
+                  <li>scikit-learn</li>
+                  <li>TensorFlow</li>
+                  <li>OpenAI integration</li>
+                  <li>AI chatbots</li>
+                  <li>Workflow automation</li>
+                </ul>
+                <p class="acc-desc">
+                  I add machine learning and AI to applications to automate work, improve productivity and create smarter user experiences.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 05 -->
+          <div class="acc-row reveal" data-row="05">
+            <button
+              type="button"
+              class="acc-trigger"
+              aria-expanded="false"
+              aria-controls="srv-panel-05"
+              id="srv-btn-05"
+            >
+              <span class="acc-num">05</span>
+              <span class="acc-title">E-commerce Development</span>
+              <span class="acc-arrow" aria-hidden="true">↘</span>
+            </button>
+            <div class="acc-panel" id="srv-panel-05" role="region" aria-labelledby="srv-btn-05">
+              <div class="acc-panel-inner">
+                <ul class="acc-bullets">
+                  <li>Product catalog &amp; search</li>
+                  <li>Shopping cart &amp; wishlist</li>
+                  <li>Stripe secure checkout</li>
+                  <li>Order management admin</li>
+                  <li>Inventory tracking</li>
+                  <li>Mobile-first storefront</li>
+                </ul>
+                <p class="acc-desc">
+                  I build complete online stores designed to convert smoothly—from product discovery through checkout and order management.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 06 -->
+          <div class="acc-row reveal" data-row="06">
+            <button
+              type="button"
+              class="acc-trigger"
+              aria-expanded="false"
+              aria-controls="srv-panel-06"
+              id="srv-btn-06"
+            >
+              <span class="acc-num">06</span>
+              <span class="acc-title">DevOps &amp; Tools</span>
+              <span class="acc-arrow" aria-hidden="true">↘</span>
+            </button>
+            <div class="acc-panel" id="srv-panel-06" role="region" aria-labelledby="srv-btn-06">
+              <div class="acc-panel-inner">
+                <ul class="acc-bullets">
+                  <li>Git &amp; GitHub workflows</li>
+                  <li>Postman API testing</li>
+                  <li>Environment configuration</li>
+                  <li>Asset &amp; build pipelines</li>
+                  <li>Deployment readiness</li>
+                  <li>Debugging &amp; monitoring</li>
+                </ul>
+                <p class="acc-desc">
+                  I keep codebases clean, tested, and ready to ship using disciplined version control and practical developer tooling.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           4. SELECTED WORK — Alternating 3-Row Showcase
+           ================================================== -->
+      <section class="work" id="project" aria-labelledby="workHeading">
+        <div class="container">
+          <div class="work-header reveal">
+            <h2 class="work-heading" id="workHeading">
+              <span class="work-heading-sans">SELECTED</span>
+              <span class="work-heading-serif">work</span>
+            </h2>
+
+            <div class="work-header-side">
+              <p>
+                Websites, machine learning apps and online stores, built with
+                clean code and a focus on speed and real users.
+              </p>
+              <a href="#contact" class="btn-lime">Read More ↗</a>
+            </div>
+          </div>
+
+          <div class="work-list">
+            <!-- #1 Work Topic First -> Picture: Café Websites -->
+            <article class="project-row reveal">
+              <div class="project-copy">
+                <span class="project-num">#1</span>
+                <h3 class="project-title">
+                  <span>CAFÉ</span>
+                  <span class="project-title-accent">Websites</span>
+                </h3>
+                <p class="project-desc">
+                  Modern, responsive websites designed for local cafés—highlighting
+                  menus, brand atmosphere, opening hours, and quick table
+                  reservation flows.
+                </p>
+                <div class="project-actions">
+                  <a href="#contact" class="btn-lime">Live Demo ↗</a>
+                  <a href="#contact" class="btn-outline">GitHub</a>
+                </div>
+              </div>
+
+              <div class="project-media">
+                <img
+                  src="./public/images/proj-cafe.webp"
+                  alt="Illustrative dark specialty café website showcase with espresso menu and table reservation button"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+
+            <!-- #2 Work Topic First -> Picture: TrendVerse (Shopify) -->
+            <article class="project-row reveal">
+              <div class="project-copy">
+                <span class="project-num">#2</span>
+                <h3 class="project-title">
+                  <span>TRENDVERSE</span>
+                  <span class="project-title-accent">Shopify</span>
+                </h3>
+                <p class="project-desc">
+                  A Shopify e-commerce storefront built for clean product
+                  discovery, collection filtering, shopping bag flows, and
+                  mobile-first apparel browsing.
+                </p>
+                <div class="project-actions">
+                  <a href="#contact" class="btn-lime">Live Demo ↗</a>
+                  <a href="#contact" class="btn-outline">GitHub</a>
+                </div>
+              </div>
+
+              <div class="project-media">
+                <img
+                  src="./public/images/proj-trendverse.webp"
+                  alt="Illustrative TrendVerse Shopify e-commerce storefront mockup with dark apparel product grid"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+
+            <!-- #3 Work Topic First -> Picture: CricMind -->
+            <article class="project-row reveal">
+              <div class="project-copy">
+                <span class="project-num">#3</span>
+                <h3 class="project-title">
+                  <span>CRICMIND</span>
+                  <span class="project-title-accent">ML App</span>
+                </h3>
+                <p class="project-desc">
+                  A cricket score predictor built with Python and machine
+                  learning—turning live match state like overs, wickets, and
+                  venue into projected first-innings totals.
+                </p>
+                <div class="project-actions">
+                  <a href="#contact" class="btn-lime">Live Demo ↗</a>
+                  <a href="#contact" class="btn-outline">GitHub</a>
+                </div>
+              </div>
+
+              <div class="project-media">
+                <img
+                  src="./public/images/proj-cricmind.webp"
+                  alt="Illustrative CricMind Python ML cricket score predictor dashboard with neon-lime projection curve"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           5. GET IN TOUCH (Two-Layer Sticky Spinning Earth)
+           Background: sticky rotating dot-matrix Earth held ONLY inside #contact
+           Foreground: heading + info + Follow me + form scrolling over it
+           ================================================== -->
+      <section class="contact" id="contact" aria-labelledby="contactHeading">
+        <!-- Sticky background layer locked inside #contact boundaries -->
+        <div class="globe-sticky-layer" aria-hidden="true">
+          <div class="globe-wrap">
+            <canvas id="earthCanvas" class="earth-canvas"></canvas>
+          </div>
+        </div>
+
+        <div class="container contact-grid">
+          <div class="contact-left reveal">
+            <h2 class="contact-heading gradient-text" id="contactHeading">
+              <span>Get in</span>
+              <span>touch</span>
+            </h2>
+
+            <dl class="contact-details">
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:suvodipsardar890@gmail.com">
+                    suvodipsardar890@gmail.com
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt>Based in</dt>
+                <dd>Kolkata, India</dd>
+              </div>
+            </dl>
+
+            <div class="follow-block">
+              <span class="follow-label">Follow me</span>
+              <div class="follow-links" aria-label="Social profiles">
+                <a href="#contact" class="social-circle" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"></circle>
+                  </svg>
+                </a>
+                <a href="#contact" class="social-circle" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect>
+                    <polygon points="10,9 15.5,12 10,15" fill="currentColor" stroke="none"></polygon>
+                  </svg>
+                </a>
+                <a href="#contact" class="social-circle" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+                <a href="#contact" class="social-circle" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.84c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="fName">Your name</label>
+                <input
+                  type="text"
+                  id="fName"
+                  name="name"
+                  placeholder="Suvodip Sardar"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="fEmail">Email address</label>
+                <input
+                  type="email"
+                  id="fEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="fPhone">Phone</label>
+                <input
+                  type="tel"
+                  id="fPhone"
+                  name="phone"
+                  placeholder="+91 00000 00000"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="field">
+                <label for="fSubject">Subject</label>
+                <input
+                  type="text"
+                  id="fSubject"
+                  name="subject"
+                  placeholder="Website, ML app, or e-commerce"
+                />
+              </div>
+
+              <div class="field field--full">
+                <label for="fMessage">Message</label>
+                <textarea
+                  id="fMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me about your project..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn-white">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================================================
+         6. FOOTER
+         Top email + CTA | Nav & Socials | Giant SUVODIP + Green Glow | Legal
+         ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="mailto:suvodipsardar890@gmail.com" class="footer-big-email">
+            suvodipsardar890@gmail.com
+          </a>
+
+          <div class="footer-cta">
+            <p class="footer-cta-title">Let's build something</p>
+            <p class="footer-cta-sub">
+              Open for freelance opportunities and collaborations.
+            </p>
+            <a href="#contact" class="btn-white">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="footer-links-row">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#service">Services</a>
+            <a href="#project">Projects</a>
+          </nav>
+
+          <div class="footer-socials" aria-label="Social links">
+            <a href="#contact">Instagram</a>
+            <a href="#contact">YouTube</a>
+            <a href="#contact">LinkedIn</a>
+            <a href="#contact">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Original soft radial green hologram glow (SUVODIP removed, drifting slowly left to right) -->
+      <div class="footer-holo-wrap" aria-hidden="true">
+        <span class="footer-glow"></span>
+      </div>
+
+      <div class="container footer-legal">
+        <p>&copy; 2026 Suvodip Sardar. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#home">Privacy policy</a>
+          <a href="#home">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./main.js?v=26" defer></script>
+  </body>
+</html>

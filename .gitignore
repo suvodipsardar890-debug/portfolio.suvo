@@ -1,0 +1,13 @@
+# Keep unused old backups out of the production repo
+public/images/cricket-predictor.webp
+public/images/intro-anime-ref.png
+public/images/intro-portrait.webp
+public/images/mock-website.webp
+public/images/proj-bag.webp
+public/images/proj-code.webp
+public/images/proj-neural.webp
+public/images/trendverse-concept.webp
+public/images/work-circuit.webp
+public/images/work-keyboard.webp
+.DS_Store
+Thumbs.db
